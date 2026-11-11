@@ -81,6 +81,11 @@ if (isset($_POST["submit"])){
 
     }
 
+    // close message block
+    echo '</div>';
+
+    // close connection
+    $mysqli->close();
 
 }
 
