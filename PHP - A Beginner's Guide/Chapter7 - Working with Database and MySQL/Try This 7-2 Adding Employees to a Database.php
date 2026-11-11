@@ -62,7 +62,7 @@ if (isset($_POST["submit"])){
         $name=$mysqli->escape_string($_POST['emp_name']);
     }
 
-    if (empty($_POST['emp_design'])){
+    if (empty($_POST['emp_design'])){  // "A better implementation"[1]
         echo 'Error: Please enter a valid employee designation';
         $inputError = true;
     }else{
@@ -82,3 +82,7 @@ if (isset($_POST["submit"])){
 </body>
 
 </html>
+
+
+Reference:
+1. https://chatgpt.com/c/6af2cded-0aa4-83ee-9d76-d1cffd8176f8
