@@ -70,8 +70,11 @@ if (isset($_POST["submit"])){
     }
 
     // add values to database using INSERT query
-    if ($inputError != true)
+    if ($inputError != true){
+
         $sql = "INSERT INTO employees(names, desination) VALUES ('$name', '$designation')";
+
+    }
 
 
 }
