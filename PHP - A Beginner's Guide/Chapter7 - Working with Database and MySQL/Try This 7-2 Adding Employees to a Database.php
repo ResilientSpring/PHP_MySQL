@@ -28,7 +28,7 @@
     Employee designation: <br/>
     <input type="text" name="emp_desig" size="40"/>
     <p></p>
-    <input type="button" name="submit" value="Submit"/>
+    <input type="submit" name="submit" value="Submit" title="Click to submit the form"/>
 </form>
 
 <?php
