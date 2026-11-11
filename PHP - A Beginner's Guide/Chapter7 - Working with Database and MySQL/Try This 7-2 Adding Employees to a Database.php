@@ -61,6 +61,9 @@ if (isset($_POST["submit"])){
         $designation = $mysqli->escape_string($_POST['emp_design']);
     }
 
+    // add values to database using INSERT query
+    if ($inputError != true)
+        $sql = "INSERT INTO employees(names, desination) VALUES ('$name', '$designation')";
 
 
 }
