@@ -61,6 +61,8 @@ if (isset($_POST["submit"])){
         $designation = $mysqli->escape_string($_POST['emp_design']);
     }
 
+
+
 }
 
 
