@@ -43,6 +43,14 @@ if (isset($_POST["submit"])){
         echo "ERROR: Cannot connect to the host.<br/>".mysqli_connect_error();
     }
 
+
+    if ($mysqli->query("CREATE DATABASE IF NOT EXISTS employee"))
+        echo "Database was created successfully.";
+    else
+        echo "Database was not created successfully.";
+
+    $mysqli->select_db("employee");
+
     // open message block
     echo '<div id="message">';
 
@@ -67,15 +75,6 @@ if (isset($_POST["submit"])){
 
 
 }
-
-
-
-if ($mysqli->query("CREATE DATABASE IF NOT EXISTS employee"))
-    echo "Database was created successfully.";
-else
-    echo "Database was not created successfully.";
-
-$mysqli->select_db("employee");
 
 
 ?>
