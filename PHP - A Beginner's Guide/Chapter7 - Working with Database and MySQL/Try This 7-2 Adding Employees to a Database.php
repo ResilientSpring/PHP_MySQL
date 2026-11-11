@@ -74,6 +74,11 @@ if (isset($_POST["submit"])){
 
         $sql = "INSERT INTO employees(names, destination) VALUES ('$name', '$designation')";
 
+        if($mysqli->query($sql) != false)
+            echo "New employee record added with ID: ".$mysqli->insert_id;
+        else
+            echo "ERROR: Could not execute query: $sql.".$mysqli->error;
+
     }
 
 
