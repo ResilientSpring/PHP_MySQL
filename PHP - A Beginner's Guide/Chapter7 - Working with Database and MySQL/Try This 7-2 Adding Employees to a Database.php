@@ -48,6 +48,18 @@ if (isset($_POST["submit"])){
 
     // retrieve and check input values
     $inputError = false;
+    if (empty($_POST['emp_name'])){
+        echo "ERROR: employee name is empty!";
+    } else{
+        $name=$mysqli->escape_string($_POST['emp_name']);
+    }
+
+    if ($inputError != true && empty($_POST['emp_design'])){
+        echo 'Error: Please enter a valid employee designation';
+        $inputError = true;
+    }else{
+        $designation = $mysqli->escape_string($_POST['emp_design']);
+    }
 
 }
 
