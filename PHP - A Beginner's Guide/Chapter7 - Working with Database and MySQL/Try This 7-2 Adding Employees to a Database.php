@@ -62,7 +62,7 @@ if (isset($_POST["submit"])){
         $name=$mysqli->escape_string($_POST['emp_name']);
     }
 
-    if ($inputError != true && empty($_POST['emp_design'])){
+    if (empty($_POST['emp_design'])){
         echo 'Error: Please enter a valid employee designation';
         $inputError = true;
     }else{
