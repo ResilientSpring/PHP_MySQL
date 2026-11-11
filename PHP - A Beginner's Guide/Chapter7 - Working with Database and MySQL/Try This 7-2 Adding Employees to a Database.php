@@ -62,11 +62,11 @@ if (isset($_POST["submit"])){
         $name=$mysqli->escape_string($_POST['emp_name']);
     }
 
-    if (empty($_POST['emp_design'])){  // "A better implementation"[1]
+    if (empty($_POST['emp_desig'])){  // "A better implementation"[1]
         echo 'Employee designation is empty!';
         $inputError = true;
     }else{
-        $designation = $mysqli->escape_string($_POST['emp_design']);
+        $designation = $mysqli->escape_string($_POST['emp_desig']);
     }
 
     // add values to database using INSERT query
