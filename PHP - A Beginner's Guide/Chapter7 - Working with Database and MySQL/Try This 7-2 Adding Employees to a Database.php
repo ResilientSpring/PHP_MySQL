@@ -32,7 +32,7 @@
 </form>
 
 <!-- "If PHP generates a message after the form, that message will naturally appear below the form in the browser.
-      This is because the HTML output follows the order in which PHP and HTML generate it."  -->
+      This is because the HTML output follows the order in which PHP and HTML generate it."[1]  -->
 
 <?php
 
