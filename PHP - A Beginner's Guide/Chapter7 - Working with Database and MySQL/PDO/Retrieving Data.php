@@ -12,4 +12,11 @@ if($result = $pdo->query($sql)){
     while ($row = $result->fetch()){
         echo $row[0].":".$row[1]."\n";
     }
+} else {
+    echo "ERROR: Could not execute $sql. " .print_r($pdo->errorInfo());
 }
+
+// close connection
+unset($pdo);
+?>
+
