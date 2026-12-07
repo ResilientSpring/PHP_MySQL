@@ -5,3 +5,6 @@ try {
 } catch (PDOException $e){
     die("ERROR: Could not connect: ".$e->getMessage());
 }
+
+// create and execute SELECT query
+$sql = "SELECT artist_id artist_name FROM artists";
