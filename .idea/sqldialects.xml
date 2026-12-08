@@ -8,6 +8,6 @@
     <file url="file://$PROJECT_DIR$/PHP - A Beginner's Guide/Chapter7 - Working with Database and MySQL/ChatGPT/Adding multiple records at once.sql" dialect="MariaDB" />
     <file url="file://$PROJECT_DIR$/PHP - A Beginner's Guide/Chapter7 - Working with Database and MySQL/Executing Queries 2.sql" dialect="MariaDB" />
     <file url="file://$PROJECT_DIR$/PHP - A Beginner's Guide/Chapter7 - Working with Database and MySQL/Executing Queries.sql" dialect="MariaDB" />
-    <file url="file://$PROJECT_DIR$/PHP - A Beginner's Guide/Chapter7 - Working with Database and MySQL/Retrieving Data.php" dialect="ClickHouse" />
+    <file url="file://$PROJECT_DIR$/PHP - A Beginner's Guide/Chapter7 - Working with Database and MySQL/MySQLi/Retrieving Data.php" dialect="ClickHouse" />
   </component>
 </project>
